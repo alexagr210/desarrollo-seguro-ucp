@@ -136,6 +136,18 @@ _Sin hallazgos._
 
 ![Historial de corridas del workflow](evidencia/Lab4-ev5.png)
 
+**Figura 6.** Historial de corridas tras el parche: las dos corridas iniciales fallan y las dos posteriores pasan.
+
+![Historial de corridas con el gate en verde](evidencia/Lab4-ev6.png)
+
+**Figura 7.** Comentario del gate en el PR después del parche: sin hallazgos, el gate pasa.
+
+![Comentario del gate sin hallazgos](evidencia/Lab4-ev7.png)
+
+**Figura 8.** Commits del PR con el check `Security Gate (SCA + IA)` aprobado y el merge habilitado.
+
+![Check aprobado y merge habilitado](evidencia/Lab4-ev8.png)
+
 ## Conclusión
 
 El pipeline **bloqueó el merge** hasta corregir la dependencia; la **IA** explicó el
